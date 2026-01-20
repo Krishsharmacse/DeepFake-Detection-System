@@ -1,0 +1,8 @@
+numpy
+opencv-python
+pillow
+tqdm
+facenet-pytorch
+scikit-learn
+seaborn
+matplotlib

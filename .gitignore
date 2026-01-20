@@ -1,0 +1,53 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+video_fpp
+best_video_model.pt
+best_celebdf_model_Krish.pt
+Celeb-DF-v2
+archive
+models
+train.ipynb
+# ===============================
+# Python cache & build
+# ===============================
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# ===============================
+# Virtual environments
+# ===============================
+.venv/
+env/
+venv/
+
+# ===============================
+# Model weights (CRITICAL)
+# ===============================
+*.pt
+*.pth
+*.ckpt
+*.keras
+*.h5
+*.onnx
+
+# ===============================
+# Datasets & large folders
+# ===============================
+video_ffpp/
+video_fpp/
+Celeb-DF-v2/
+archive/
+data/
+datasets/

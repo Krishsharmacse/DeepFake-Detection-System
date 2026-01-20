@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TERMINUS | Multi-Modal Deepfake Detection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/Frontend/styles.css">
+
+    
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="brand">
+            <div class="brand-title">TERMINUS</div>
+            <div class="brand-subtitle">v5.0 // MULTI-MODAL AGENT</div>
+        </div>
+        
+        <div class="nav-menu">
+            <div class="nav-item active" onclick="switchTab('dashboard', this)">
+                <i class="fas fa-th-large"></i> Dashboard
+            </div>
+            <div class="nav-item" onclick="switchTab('camera', this)">
+                <i class="fas fa-video"></i> Live Camera
+            </div>
+            <div class="nav-item" onclick="switchTab('upload', this)">
+                <i class="fas fa-microscope"></i> File Analysis
+            </div>
+            <div class="nav-item" onclick="switchTab('history', this)">
+                <i class="fas fa-database"></i> Log Archive
+            </div>
+        </div>
+
+        <div class="status-widget">
+            <div class="status-header">
+                <span class="status-dot"></span> 
+                <span style="color:var(--neon-green)">MULTI-MODAL ACTIVE</span>
+            </div>
+            <div class="status-item">
+                <span class="status-label">GPU ACCEL:</span>
+                <span class="status-value">ENABLED</span>
+            </div>
+            <div class="status-item">
+                <span class="status-label">ANALYSIS MODE:</span>
+                <span class="status-value">VIDEO + AUDIO</span>
+            </div>
+            <div class="status-item">
+                <span class="status-label">AGENT STATUS:</span>
+                <span class="status-value">ACTIVE</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Dashboard Section -->
+        <div id="dashboard" class="section active">
+            <div class="section-header">
+                <div>
+                    <h1 class="section-title">MULTI-MODAL AGENT STATUS</h1>
+                    <div class="section-subtitle">Real-time monitoring of AI forensic analysis systems (Video + Audio)</div>
+                </div>
+                <div style="font-family: var(--font-mono); color: var(--neon-green);">
+                    <i class="fas fa-satellite-dish"></i> SYSTEM ONLINE
+                </div>
+            </div>
+            
+            <div class="panel">
+                <div class="panel-header">
+                    <div class="panel-title">
+                        <i class="fas fa-terminal"></i> TERMINAL OUTPUT
+                    </div>
+                    <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-dim);">
+                        AUTO-REFRESH: ENABLED
+                    </div>
+                </div>
+                
+                <div class="terminal-window" id="terminal">
+                    <div class="terminal-content">
+                        <div class="terminal-line">
+                            <span class="terminal-time">[12:45:23]</span> 
+                            <span class="terminal-prompt">>></span> 
+                            <span>Terminus Multi-Modal Core initialized. AI Agent awaiting uplink...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-top: 25px;">
+                <div class="panel">
+                    <div class="panel-title">
+                        <i class="fas fa-brain"></i> AI AGENT STATUS
+                    </div>
+                    <div style="margin-top: 20px; font-family: var(--font-mono);">
+                        <div style="color: var(--neon-green); margin-bottom: 10px;">
+                            <i class="fas fa-check-circle"></i> Neural networks: ACTIVE
+                        </div>
+                        <div style="color: var(--neon-green); margin-bottom: 10px;">
+                            <i class="fas fa-check-circle"></i> Video analysis: ONLINE
+                        </div>
+                        <div style="color: var(--neon-green); margin-bottom: 10px;">
+                            <i class="fas fa-check-circle"></i> Audio analysis: READY
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="panel">
+                    <div class="panel-title">
+                        <i class="fas fa-shield-alt"></i> SYSTEM INTEGRITY
+                    </div>
+                    <div style="margin-top: 20px;">
+                        <div style="margin-bottom: 15px;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                <span style="color: var(--text-dim);">Video Firewall:</span>
+                                <span style="color: var(--neon-green);">100%</span>
+                            </div>
+                            <div class="progress-bar" style="display: block; height: 8px;">
+                                <div class="progress-fill" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                <span style="color: var(--text-dim);">Audio Encryption:</span>
+                                <span style="color: var(--neon-green);">100%</span>
+                            </div>
+                            <div class="progress-bar" style="display: block; height: 8px;">
+                                <div class="progress-fill" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Camera Section -->
+        <div id="camera" class="section">
+            <div class="section-header">
+                <div>
+                    <h1 class="section-title">REAL-TIME SURVEILLANCE</h1>
+                    <div class="section-subtitle">Live deepfake detection with hardware acceleration</div>
+                </div>
+                <div style="font-family: var(--font-mono); color: var(--cyber-blue);">
+                    <i class="fas fa-bolt"></i> CUDA ACCELERATED
+                </div>
+            </div>
+            
+            <div class="panel">
+                <div class="panel-header">
+                    <div class="panel-title">
+                        <i class="fas fa-camera"></i> FORENSIC CAMERA FEED
+                    </div>
+                    <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-dim);">
+                        STREAM: 0 (Integrated Webcam)
+                    </div>
+                </div>
+                
+                <div class="cam-placeholder inactive" id="camera-feed">
+                    <div class="scan-line"></div>
+                    <i class="fas fa-camera cam-icon"></i>
+                    <h2 class="cam-status" id="camera-status">CAMERA OFFLINE</h2>
+                    <p class="cam-info" id="camera-info">
+                        Click the "START CAMERA" button below to launch the hardware-accelerated forensic camera window.
+                        Real-time analysis will be performed at 30 FPS with temporal consistency checks.
+                    </p>
+                    
+                    <div class="camera-controls">
+                        <button class="camera-btn start-camera-btn" id="start-camera-btn" onclick="launchLiveCamera()">
+                            <i class="fas fa-play"></i> START CAMERA
+                        </button>
+                        <button class="camera-btn stop-camera-btn" id="stop-camera-btn" onclick="stopLiveCamera()" disabled>
+                            <i class="fas fa-stop"></i> STOP CAMERA
+                        </button>
+                    </div>
+                    
+                    <div class="camera-status-indicator" id="camera-status-indicator">
+                        <div class="status-indicator-dot" id="status-dot"></div>
+                        <span id="status-text">Camera offline. Ready to initialize.</span>
+                    </div>
+                    
+                    <div class="cam-details">
+                        <div class="cam-details-line">
+                            <span class="cam-details-label">MODEL:</span>
+                            <span class="cam-details-value">YOLOv8-FACE + BiLSTM-EFFNET</span>
+                        </div>
+                        <div class="cam-details-line">
+                            <span class="cam-details-label">RESOLUTION:</span>
+                            <span class="cam-details-value">1920x1080 @ 30 FPS</span>
+                        </div>
+                        <div class="cam-details-line">
+                            <span class="cam-details-label">ANALYSIS MODE:</span>
+                            <span class="cam-details-value">REAL-TIME TEMPORAL</span>
+                        </div>
+                        <div class="cam-details-line">
+                            <span class="cam-details-label">CONTROLS:</span>
+                            <span class="cam-details-value">PRESS 'Q' TO CLOSE WINDOW</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Upload Section -->
+        <div id="upload" class="section">
+            <div class="section-header">
+                <div>
+                    <h1 class="section-title">MULTI-MODAL FORENSIC SCANNER</h1>
+                    <div class="section-subtitle">Deep temporal analysis for video & audio files</div>
+                </div>
+                <div style="font-family: var(--font-mono); color: var(--neon-green);">
+                    <i class="fas fa-clock"></i> ANALYSIS READY
+                </div>
+            </div>
+            
+            <div class="panel">
+                <div class="panel-header">
+                    <div class="panel-title">
+                        <i class="fas fa-file-upload"></i> UPLOAD FOR ANALYSIS
+                    </div>
+                    <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-dim);">
+                        MAX SIZE: 2GB | VIDEO: MP4, AVI, MOV | AUDIO: MP3, WAV, M4A
+                    </div>
+                </div>
+                
+                <!-- File Type Selector -->
+                <div class="file-type-selector">
+                    <button class="file-type-btn active" id="video-btn" onclick="selectFileType('video')">
+                        <i class="fas fa-video"></i> VIDEO ANALYSIS
+                    </button>
+                    <button class="file-type-btn" id="audio-btn" onclick="selectFileType('audio')">
+                        <i class="fas fa-volume-up"></i> AUDIO ANALYSIS
+                    </button>
+                </div>
+                
+                <!-- Video Upload Zone -->
+                <div class="drop-zone" id="video-drop-zone" onclick="triggerUpload('video')">
+                    <i class="fas fa-video drop-zone-icon"></i>
+                    <h3 class="drop-zone-title">UPLINK VIDEO FOR ANALYSIS</h3>
+                    <p class="drop-zone-subtitle">
+                        Agent will perform frame-by-frame deep temporal analysis using Celeb-DF neural networks.
+                        Upload MP4, AVI, or MOV files for forensic examination.
+                    </p>
+                    <div class="drop-zone-info">
+                        <i class="fas fa-info-circle"></i> Click or drag & drop video files here
+                    </div>
+                </div>
+                
+                <!-- Audio Upload Zone -->
+                <div class="drop-zone" id="audio-drop-zone" onclick="triggerUpload('audio')" style="display: none;">
+                    <i class="fas fa-volume-up drop-zone-icon"></i>
+                    <h3 class="drop-zone-title">UPLINK AUDIO FOR ANALYSIS</h3>
+                    <p class="drop-zone-subtitle">
+                        Agent will perform spectral analysis using WavLM neural networks.
+                        Upload MP3, WAV, or M4A files for forensic audio examination.
+                    </p>
+                    <div class="drop-zone-info">
+                        <i class="fas fa-info-circle"></i> Click or drag & drop audio files here
+                    </div>
+                </div>
+                
+                <div id="upload-progress" class="progress-container" style="display: none;">
+                    <div class="progress-header">
+                        <span id="progress-label">PROCESSING VIDEO</span>
+                        <span id="progress-percent">0%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="prog-fill"></div>
+                    </div>
+                </div>
+                
+                <div id="analysis-result" class="result-card"></div>
+            </div>
+        </div>
+
+        <!-- History Section -->
+        <div id="history" class="section">
+            <div class="section-header">
+                <div>
+                    <h1 class="section-title">MULTI-MODAL SCAN ARCHIVE</h1>
+                    <div class="section-subtitle">Complete history of forensic analysis (Video + Audio)</div>
+                </div>
+                <div style="font-family: var(--font-mono); color: var(--text-dim);">
+                    <i class="fas fa-history"></i> LAST UPDATED: TODAY 12:45
+                </div>
+            </div>
+            
+            <div class="panel">
+                <div class="panel-header">
+                    <div class="panel-title">
+                        <i class="fas fa-table"></i> ANALYSIS HISTORY
+                    </div>
+                    <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-dim);">
+                        TOTAL RECORDS: <span id="record-count">0</span>
+                    </div>
+                </div>
+                
+                <table class="history-table">
+                    <thead>
+                        <tr>
+                            <th>FILE ID</th>
+                            <th>TYPE</th>
+                            <th>DATE/TIME</th>
+                            <th>VERDICT</th>
+                            <th>ANOMALY %</th>
+                            <th>FRAMES/SAMPLES</th>
+                            <th>ACTION</th>
+                        </tr>
+                    </thead>
+                    <tbody id="history-body">
+                        <!-- Data will be populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- JavaScript with Multi-Modal Support -->
+    <script src="/Frontend/script.js"></script>
+
+</body>
+</html>
